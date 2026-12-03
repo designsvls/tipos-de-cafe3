@@ -11,7 +11,7 @@ Projeto da disciplina **Linguagem de Script para Web** (Análise e Desenvolvimen
 
 ## Links
 
-- Repositório: https://github.com/gabrielveloso-sys/tipos-de-cafe2
+- Repositório: https://github.com/gabrielveloso-sys/tipos-de-cafe3
 - Site publicado: https://designsvls.github.io/tipos-de-cafe3/
 
 ## Atividade 3: Catálogo dinâmico em JSON
