@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://gabrielveloso-sys.github.io/tipos-de-cafe/sitemap.xml
